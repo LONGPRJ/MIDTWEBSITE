@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Football Shoes Store</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f0f1f4;
+            color: #111;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        nav {
+            background: #646262;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            margin-top: 20px;
+            position: relative;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo a {
+            text-decoration: none;
+            color: #000;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #111;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: #ff9900;
+        }
+
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0%;
+            height: 2px;
+            background: #ff9900;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .hero {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+            margin-top: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero-text {
+            width: 45%;
+            z-index: 2;
+        }
+
+        .hero-text small {
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #777;
+        }
+
+        .hero-text h1 {
+            font-size: 50px;
+            margin: 15px 0;
+            line-height: 1.1;
+        }
+
+        .hero-text p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 14px 28px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff9900;
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            width: 50%;
+            z-index: 2;
+        }
+
+        .hero-image img {
+            width: 100%;
+            filter: drop-shadow(0 20px 20px rgba(0, 0, 0, 0.2));
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .yellow-shape {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: #ffbf00;
+            transform: rotate(45deg);
+            right: -120px;
+            bottom: -120px;
+            z-index: 1;
+        }
+
+        section {
+            background: #fff;
+            margin-top: 30px;
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <nav>
+            <div class="logo">
+                <a href="./index.html">NIKE</a>
+            </div>
+            <ul>
+                <li><a href="man.html">FOOTBALL</a></li>
+                <li><a href="woman.html">RUNNING</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <div class="nav-right">
+                <span>🔍 SEARCH</span>
+            </div>
+        </nav>
+        <section style="background:#fff; padding:60px 40px; margin-top:20px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:40px; flex-wrap:wrap;">
+
+        <div style="flex:1; min-width:300px;">
+            <h1 style="font-size:48px; margin-bottom:20px;">
+                Welcome to Sport Store
+            </h1>
+
+            <p style="font-size:18px; color:#555; line-height:1.8;">
+                Welcome to our premier sports store, your ultimate destination for both high-performance running shoes and elite football boots. From hitting your personal records on the pavement with responsive road runners to dominating the pitch with precision-engineered cleats, we provide top-tier footwear from world-class brands to elevate every single step of your athletic journey.
+            </p>
+
+            <a href="shop.html" class="btn" style="margin-top:20px;">
+                Shop Collection
+            </a>
+        </div>
+
+        <div style="flex:1; text-align:center; min-width:300px;">
+            <img
+                src="https://pngimg.com/uploads/football_boots/football_boots_PNG34.png"
+                alt="Football Boot"
+                style="width:100%; max-width:550px; filter:drop-shadow(0 20px 20px rgba(0,0,0,.2));"
+            >
+        </div>
+
+    </div>
+</section>
+
+      

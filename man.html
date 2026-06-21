@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Football Boots</title>
+
+      <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f0f1f4;
+            color: #111;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav {
+            background: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            margin-top: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo a {
+            text-decoration: none;
+            color: #000;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        section {
+            background: #fff;
+            margin-top: 30px;
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-link {
+            text-decoration: none;
+            color: #111;
+        }
+
+        .product-card {
+            background: #fafafa;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            transition: 0.3s;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            transition: 0.4s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.06) rotate(-4deg);
+        }
+
+        .product-card h3 {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        .product-card p.shoe-desc {
+            font-size: 13px;
+            color: #666;
+            font-weight: normal;
+            margin-top: 5px;
+            line-height: 1.4;
+        }
+
+        .product-card p.shoe-price {
+            color: #ff9900;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+        footer {
+            background: #000;
+            color: #fff;
+            margin-top: 40px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+       
+        @media (max-width: 992px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+        <section id="man-boots-catalog">
+            <h2 class="section-title">FOOTBALL BOOTS</h2>
+            
+            <div class="products">
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://pngimg.com/uploads/football_boots/football_boots_PNG26.png" alt="Nike Mercurial Vapor 16 Elite">
+                        <h3>Nike Mercurial Vapor 16 Elite</h3>
+                        <p>$259.99</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://pngimg.com/uploads/football_boots/football_boots_PNG19.png" alt="Nike Phantom GX 2 Elite">
+                        <h3>Nike Phantom GX 2 Elite</h3>
+                        <p>$274.99</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://pngimg.com/uploads/football_boots/football_boots_PNG5.png" alt="Nike Tiempo Legend 10 Elite">
+                        <h3>Nike Tiempo Legend 10 Elite</h3>
+                        <p>$239.99</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://pngimg.com/uploads/football_boots/football_boots_PNG44.png" alt="Nike Air Zoom Mercurial FG">
+                        <h3>Nike Air Zoom Mercurial FG</h3>
+                        <p>$259.99</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://pngimg.com/uploads/football_boots/football_boots_PNG27.png" alt="Nike Mercurial Superfly 10 Elite">
+                        <h3>Nike Mercurial Superfly 10 Elite</h3>
+                        <p>$299.99</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <div class="action-container">
+                <a href="../index.html" class="btn">Back Home</a>
+            </div>
+        </section>
+
+    <a href="index.html" class="back-btn">Back Home</a>
+
+</body>
+</html>

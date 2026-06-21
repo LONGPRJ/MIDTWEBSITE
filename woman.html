@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+</head>
+<body>
+    <h1></h1>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f0f1f4;
+            color: #111;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        nav {
+            background: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            margin-top: 20px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .logo a {
+            text-decoration: none;
+            color: #000;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        section {
+            background: #fff;
+            margin-top: 30px;
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 35px;
+            line-height: 1.5;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .product-link {
+            text-decoration: none;
+            color: #111;
+        }
+
+        .product-card {
+            background: #fafafa;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            transition: 0.3s;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            transition: 0.4s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.06) rotate(-4deg);
+        }
+
+        .product-card h3 {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        .product-card p.shoe-desc {
+            font-size: 13px;
+            color: #666;
+            font-weight: normal;
+            margin-top: 5px;
+            line-height: 1.4;
+        }
+
+        .product-card p.shoe-price {
+            color: #ff9900;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+        footer {
+            background: #000;
+            color: #fff;
+            margin-top: 40px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+       
+        @media (max-width: 992px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <section id="running-shoes">
+            <h2 class="section-title">NIKE PERFORMANCE RUNNING</h2>
+            
+            <div class="products">
+                
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://media.sportsdirect.com.au/cdn-cgi/image/fit=scale-down,f=auto,w=2400/https://res.cloudinary.com/accentgr/image/upload/Nike%2FFD2722-115_1" alt="Nike Pegasus 41">
+                        <h3>Nike Air Zoom Pegasus 41</h3>
+                        
+                        <p class="shoe-price">$140.00</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw871ae0d6/nk/b03/9/0/7/b/4/b03907b4_a52f_46a8_b195_2e79ded93212.png" alt="Nike Invincible 3">
+                        <h3>Nike Invincible 3</h3>
+                        
+                        <p class="shoe-price">$180.00</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dwcd5d3265/nk/6a5/8/8/0/3/4/6a588034_2960_4631_b425_c94c665175d5.jpg?sw=700&sh=700&sm=fit&q=100&strip=false" alt="Nike Vaporfly 3">
+                        <h3>Nike Vaporfly 3</h3>
+                        
+                        <p class="shoe-price">$260.00</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://www.nike.sa/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dwf905e59a/nk/02c/2/5/b/2/b/02c25b2b_77db_4e3c_82d6_f8d8ef356898.jpg?sw=700&sh=700&sm=fit&q=100&strip=false" alt="Nike Vomero 17">
+                        <h3>Nike Air Zoom Vomero 17</h3>
+                        
+                        <p class="shoe-price">$160.00</p>
+                    </div>
+                </a>
+
+                <a href="./shop.html" class="product-link">
+                    <div class="product-card">
+                        <img src="https://therunnersshop.com.au/cdn/shop/files/whitestructurea_580x.png?v=1753769140" alt="Nike Structure 25">
+                        <h3>Nike Air Zoom Structure 25</h3>
+                    
+                        <p class="shoe-price">$140.00</p>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+    <a href="index.html" class="back-btn">Back Home</a>
+</body>
+</html>
